@@ -54,7 +54,7 @@ Chat with OpenAI, Claude, DeepSeek or any OpenAI-compatible model in an Obsidian
 
 ## Installation
 
-Community directory submission is pending. Once published, use **Settings → Community plugins → Browse** and install **AI Note Agent** with plugin ID `ai-note-agent`. For now, use the release files below.
+Install **AI Note Agent** from the [community directory](https://community.obsidian.md/plugins/ai-note-agent), or use **Settings → Community plugins → Browse** in Obsidian. Confirm the plugin ID is `ai-note-agent`. Newly published entries can take time to appear in the in-app catalog; if it is not available yet, use the release files below.
 
 Manual install: download `main.js`, `manifest.json` and `styles.css` from the latest [release](https://github.com/open-center/ai-note-agent/releases) into `<vault>/.obsidian/plugins/ai-note-agent/`, then enable the plugin.
 
@@ -137,7 +137,7 @@ zhang33 · [zyb@zhang33.net](mailto:zyb@zhang33.net) · part of [OpenCenter](htt
 
 ### 从旧 ID 迁移
 
-这是使用 `ai-note-agent` ID 的新插件条目，版本从 `1.0.0` 开始，延续[原项目](https://github.com/open-center/obsidian-ai-note-agent)的功能。旧条目使用 `notewright` ID，最后正式发布版本为 `1.2.2`；两个项目的版本号独立。社区目录提交尚在进行，当前可通过本仓库的 Release 手动安装。旧版用户需要安装新插件，设置不会自动转移：
+这是使用 `ai-note-agent` ID 的新插件条目，版本从 `1.0.0` 开始，延续[原项目](https://github.com/open-center/obsidian-ai-note-agent)的功能。旧条目使用 `notewright` ID，最后正式发布版本为 `1.2.2`；两个项目的版本号独立。新条目已在[社区目录](https://community.obsidian.md/plugins/ai-note-agent)发布。在 Obsidian「设置 → 第三方插件 → 浏览」中安装，并确认 ID 为 `ai-note-agent`。新条目同步到应用内列表可能有延迟；暂时搜不到时，可通过本仓库的 Release 手动安装。旧版用户需要安装新插件，设置不会自动转移：
 
 1. 备份 `<仓库>/.obsidian/plugins/notewright/`（包括 `data.json`），并停用旧插件。
 2. 安装 manifest ID 为 `ai-note-agent` 的新版，暂不启用。
