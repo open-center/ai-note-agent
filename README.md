@@ -60,7 +60,7 @@ Manual install: download `main.js`, `manifest.json` and `styles.css` from the la
 
 ### Moving from `notewright` to `ai-note-agent`
 
-This is a new community plugin entry, starting at version `1.0.0`, that continues the functionality of [the original project](https://github.com/open-center/obsidian-ai-note-agent). The old entry uses ID `notewright` and ends at version `1.2.2`; its version numbers are separate from this project. Install the new plugin to move to `ai-note-agent`; settings do not transfer automatically:
+This is a new community plugin entry, starting at version `1.0.0`, that continues the functionality of [the original project](https://github.com/open-center/obsidianainoteagent). The old entry uses ID `notewright` and ends at version `1.2.2`; its version numbers are separate from this project. Install the new plugin to move to `ai-note-agent`; settings do not transfer automatically:
 
 1. Back up `<vault>/.obsidian/plugins/notewright/`, including `data.json`, and disable the old plugin.
 2. Install the release whose manifest ID is `ai-note-agent`, leaving it disabled for now.
@@ -137,7 +137,7 @@ zhang33 · [zyb@zhang33.net](mailto:zyb@zhang33.net) · part of [OpenCenter](htt
 
 ### 从旧 ID 迁移
 
-这是使用 `ai-note-agent` ID 的新插件条目，版本从 `1.0.0` 开始，延续[原项目](https://github.com/open-center/obsidian-ai-note-agent)的功能。旧条目使用 `notewright` ID，最后正式发布版本为 `1.2.2`；两个项目的版本号独立。新条目已在[社区目录](https://community.obsidian.md/plugins/ai-note-agent)发布。在 Obsidian「设置 → 第三方插件 → 浏览」中安装，并确认 ID 为 `ai-note-agent`。新条目同步到应用内列表可能有延迟；暂时搜不到时，可通过本仓库的 Release 手动安装。旧版用户需要安装新插件，设置不会自动转移：
+这是使用 `ai-note-agent` ID 的新插件条目，版本从 `1.0.0` 开始，延续[原项目](https://github.com/open-center/obsidianainoteagent)的功能。旧条目使用 `notewright` ID，最后正式发布版本为 `1.2.2`；两个项目的版本号独立。新条目已在[社区目录](https://community.obsidian.md/plugins/ai-note-agent)发布。在 Obsidian「设置 → 第三方插件 → 浏览」中安装，并确认 ID 为 `ai-note-agent`。新条目同步到应用内列表可能有延迟；暂时搜不到时，可通过本仓库的 Release 手动安装。旧版用户需要安装新插件，设置不会自动转移：
 
 1. 备份 `<仓库>/.obsidian/plugins/notewright/`（包括 `data.json`），并停用旧插件。
 2. 安装 manifest ID 为 `ai-note-agent` 的新版，暂不启用。
